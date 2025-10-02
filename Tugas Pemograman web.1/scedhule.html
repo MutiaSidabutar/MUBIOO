@@ -1,0 +1,252 @@
+<html lang="id">
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mutia Elshaday Sidabutar</title>
+<link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      background:linear-gradient(135deg, #11cb39, #1a89f0);
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+     select{
+  text-align: center; /* Biar judul  ke tengah */
+}
+
+ table {
+  margin: 0 auto; /* Biar tabel ada di tengah */
+  border-collapse: collapse;
+  width: 60%; /* opsional */
+}
+
+th,td{
+  border: 1px solid white;
+  padding: 10px;
+}
+
+    header ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      padding: 0;
+    }
+
+    header ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      margin-top: 20px;
+    }
+
+    .button-container {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .button-container a {
+      background: white;
+      color: #1a89f0;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .button-container a:hover {
+      background: #1a89f0;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+     body.dark-mode {
+      background: #121212;
+      color: #e0e0e0;
+    }
+      #toggleMode {
+      margin: 20px auto;
+      display: block;
+      padding: 10px 20px;
+      border: none;
+      background: #1a89f0;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #toggleMode:hover {
+      background: #0d5dad;
+    }
+  </style>
+</head>
+<body>
+ 
+  <header> 
+    <h1><a href="portofolio.html" style="color:white; text-decoration:none;">MUBIO</a></h1>
+      
+  </header>
+  <div id="digitalClock" style="
+       font-size: 24px; 
+       font-weight: bold; 
+       color: darkblue;
+       margin-top:20px;">
+       00:00:00
+  </div>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      let hours = now.getHours();
+      let minutes = now.getMinutes();
+      let seconds = now.getSeconds();
+
+     
+      hours = hours < 10 ? "0" + hours : hours;
+      minutes = minutes < 10 ? "0" + minutes : minutes;
+      seconds = seconds < 10 ? "0" + seconds : seconds;
+
+      document.getElementById("digitalClock").textContent = 
+        hours + ":" + minutes + ":" + seconds;
+    }
+
+
+    setInterval(updateClock, 1000);
+    updateClock(); 
+  </script>
+
+   
+  
+  <h1>Welcome to My Portofolio</h1>
+  <img src="Pict me.jpg" alt="Mutia Elshaday Sidabutar">
+<body>
+
+  <section id="SCHEDULE">
+    <h2><u> Jadwal Kuliah</u></h2>
+    <table>
+      <tr>
+        <th bgcolor="#4d384c">Hari</th>
+        <th bgcolor="#4d384c">Mata Kuliah</th>
+        <th bgcolor="#4d384c">Jam</th>
+        <th bgcolor="#4d384c">Ruangan</th>
+      </tr>
+      <tr>
+        <td bgcolor="#ac14a6" rowspan="2">Senin</td>
+        <td bgcolor="#ac14a6">Desain Interaksi</td>
+        <td bgcolor="#ac14a6"> 10.30 - 12.10 </td>
+         <td bgcolor="#ac14a6"  >C-101</td>
+      </tr>
+   <tr></tr>
+
+      <tr>
+       <td bgcolor="#e171dc" rowspan="3">Selasa</td>
+        <td bgcolor="#e171dc">IELTS Preposition</td>
+        <td bgcolor="#e171dc"> 10.30 - 12.10 </td>
+         <td bgcolor="#e171dc"  > D-101</td>
+      </tr>
+      <tr> 
+        <td bgcolor="#e171dc">Kecerdasan buatan</td>
+        <td bgcolor="#e171dc">13.50 - 16.20 </td>
+         <td bgcolor="#e171dc"  > D-104</td></tr>
+    <tr></tr>
+
+  <tr>
+     <td bgcolor="#ac14a6" rowspan="3">Rabu</td>
+        <td bgcolor="#ac14a6">Pemograman Web</td>
+        <td bgcolor="#ac14a6"> 08.00 - 10.30</td>
+         <td bgcolor="#ac14a6"  >D-103</td>
+  </tr>
+   <tr> 
+        <td bgcolor="#ac14a6">Basis Data</td>
+        <td bgcolor="#ac14a6"> 14.40-17.10</td>
+         <td bgcolor="#ac14a6"  >D-103</td>
+  </tr>
+   <tr></tr>
+
+      <tr>
+       <td bgcolor="#e171dc" rowspan="2">Kamis</td>
+        <td bgcolor="#e171dc"> Etika Profesi</td>
+        <td bgcolor="#e171dc"> 08.00 - 09.40</td>
+         <td bgcolor="#e171dc"  > D-104</td>
+      </tr>
+    <tr></tr>
+
+  <tr>
+     <td bgcolor="#ac14a6" rowspan="3">Jumat</td>
+        <td bgcolor="#ac14a6"> Wirausaha Digital</td>
+        <td bgcolor="#ac14a6"> 08.00 - 09.40</td>
+         <td bgcolor="#ac14a6"  >D-104</td>
+        
+         <tr></tr>
+      
+         <td bgcolor="#ac14a6"> Struktur Data</td>
+        <td bgcolor="#ac14a6"> 13.50 - 16.20</td>
+         <td bgcolor="#ac14a6"  >D-101</td>
+  </tr>
+    </table>
+  </section>
+  </body>
+  
+
+  <div class="button-container">
+    <a href="index.html"> back to HOME</a></a>
+    <a href="biodata.html">to Biodata</a>
+    <a href="scedhule.html">to Scedhule</a>
+    <a href="contact.html">Contact Me</a>
+  </div>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biodata</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Ini Halaman Biodata</h1>
+<button id="toggleMode">🌙 Dark Mode</button>
+<a href="index.html">Kembali ke Index</a>
+
+<script>
+const toggleButton = document.getElementById('toggleMode');
+
+// Saat halaman dimuat
+if (localStorage.getItem('theme') === 'dark') {
+  document.body.classList.add('dark-mode');
+  toggleButton.textContent = '☀ Light Mode';
+}
+
+toggleButton.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
+
+  if (document.body.classList.contains('dark-mode')) {
+    localStorage.setItem('theme', 'dark');
+    toggleButton.textContent = '☀ Light Mode';
+  } else {
+    localStorage.setItem('theme', 'light');
+    toggleButton.textContent = '🌙 Dark Mode';
+  }
+});
+</script>
+
+</body>
+</html>
+
+</body>
+</html>

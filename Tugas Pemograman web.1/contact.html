@@ -1,0 +1,242 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mutia Elshaday Sidabutar</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #11cb39, #1a89f0);
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    header ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      padding: 0;
+    }
+
+    header ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Bagian Contact */
+    section#contact {
+      text-align: center;
+      margin-top: 50px;   /* kasih jarak lebih */
+    }
+
+    section#contact h2 {
+      margin-bottom: 30px; /* spasi di bawah judul */
+    }
+
+    .sosmed {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      margin-bottom: 50px;
+    }
+
+    .sosmed a {
+      text-align: center;
+      text-decoration: blue;
+      color: white;
+    }
+
+    .sosmed img {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+
+    .contact-person {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+     .button-container {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .button-container a {
+      background: white;
+      color: #1a89f0;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .button-container a:valid {
+      background: #1a89f0;
+      color: white;
+      box-shadow: 0 4px 10px rgba(218, 82, 82, 0.3);
+    }
+     body.dark-mode {
+      background: #121212;
+      color: #e0e0e0;
+    }
+      #toggleMode {
+      margin: 20px auto;
+      display: block;
+      padding: 10px 20px;
+      border: none;
+      background: #1a89f0;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #toggleMode:hover {
+      background: #0d5dad;
+    }
+  </style>
+</head>
+<body>
+      
+  <header> 
+    <h1><a href="#" style="color:white; text-decoration:none;">MUBIO</a></h1>
+ 
+  </header>
+  <div id="digitalClock" style="
+       font-size: 24px; 
+       font-weight: bold; 
+       color: darkblue;
+       margin-top:20px;
+       text-align: center;">
+       00:00:00
+  </div>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      let hours = now.getHours();
+      let minutes = now.getMinutes();
+      let seconds = now.getSeconds();
+
+     
+      hours = hours < 10 ? "0" + hours : hours;
+      minutes = minutes < 10 ? "0" + minutes : minutes;
+      seconds = seconds < 10 ? "0" + seconds : seconds;
+
+      document.getElementById("digitalClock").textContent = 
+        hours + ":" + minutes + ":" + seconds;
+    }
+
+
+    setInterval(updateClock, 1000);
+    updateClock(); 
+  </script>
+
+
+  <div class="medsos">
+    <div class="container">
+      <ul>
+        <li><a href="https://www.facebook.com/share/17KHSpGm5d/"><i class="fa-brands fa-facebook"></i></a></li>
+        <li><a href="https://www.instagram.com/mes_876?igsh=ZXlqcjA3c2NlMzFu"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="https://www.tiktok.com/@mesae26?_t=ZS-8zVO0TmiH7Q&_r=1"><i class="fa-brands fa-tiktok"></i></a></li>
+      </ul>
+    </div>
+  </div>
+
+  
+
+  <section id="contact">
+    <h2>Contact & Sosial Media</h2>
+    <div class="sosmed">
+      <a href="https://www.instagram.com/mes_876?igsh=ZXlqcjA3c2NlMzFu" target="_blank">
+        <img src="instagram.jpg" alt="Instagram">
+        <p>Account Instagram</p>
+      </a>
+      <a href="https://www.tiktok.com/@mesae26?_t=ZS-8zVO0TmiH7Q&_r=1" target="_blank">
+        <img src="tiktok.jpg" alt="TikTok">
+        <p>Account TikTok</p>
+      </a>
+    </div>
+
+    <div class="contact-person">
+      📞 Contact Person: +62 822-7340-7936
+    </div> 
+  </section>
+   
+  <div class="button-container">
+    <a href="index.html"> back to HOME</a> </a>
+    <a href="biodata.html">to Biodata</a>
+    <a href="scedhule.html">to Scedhule</a>
+    <a href="contact.html">to contact Me</a>
+  </div>
+
+ <script>
+ 
+  const sosmedLinks = document.querySelectorAll('.sosmed a');
+
+  
+  sosmedLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      alert('Anda akan diarahkan ke ' + link.querySelector('p').textContent);
+    });
+  });
+
+ 
+  const contactNumber = document.querySelector('.contact-person');
+  contactNumber.addEventListener('click', () => {
+    alert('Membuka aplikasi panggilan untuk ' + contactNumber.textContent);
+  });
+
+  const backButton = document.querySelector('.button-container a[href="portofolio.html"]');
+  backButton.addEventListener('click', (event) => {
+    const confirmLeave = confirm('Yakin ingin kembali ke halaman Home?');
+    if (!confirmLeave) {
+      event.preventDefault(); 
+    }
+  });
+  
+</script>
+
+<script>
+  const toggleButton = document.getElementById('toggleMode');
+
+  // Saat halaman dimuat, cek mode yang disimpan di localStorage
+  if (localStorage.getItem('theme') === 'dark') {
+    document.body.classList.add('dark-mode');
+    toggleButton.textContent = '☀ Light Mode';
+  }
+
+  // Saat tombol di-klik
+  toggleButton.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+
+    // Simpan pilihan ke localStorage
+    if (document.body.classList.contains('dark-mode')) {
+      localStorage.setItem('theme', 'dark');
+      toggleButton.textContent = '☀ Light Mode';
+    } else {
+      localStorage.setItem('theme', 'light');
+      toggleButton.textContent = '🌙 Dark Mode';
+    }
+  });
+</script>
+ 
+</body>
+</html>
